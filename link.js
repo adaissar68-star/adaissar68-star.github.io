@@ -1,1 +1,1 @@
-const SITE_URL = "https://sailing-achieved-halo-roughly.trycloudflare.com";
+const SITE_URL = "https://trans-prescription-determine-follow.trycloudflare.com";
