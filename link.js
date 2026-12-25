@@ -1,1 +1,1 @@
-const SITE_URL = "https://manuals-judge-songs-impaired.trycloudflare.com";
+const SITE_URL = "https://spot-niagara-boulevard-herbs.trycloudflare.com";
