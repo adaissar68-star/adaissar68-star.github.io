@@ -2,23 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
 <title>Ada Issar</title>
+<meta name="description" content="Ada Issar's website, shop and Instagram.">
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wall" aria-hidden="true">
-  <img src="bg/1.jpg" alt=""><img src="bg/2.jpg" alt=""><img src="bg/3.jpg" alt="">
-  <img src="bg/4.jpg" alt=""><img src="bg/5.jpg" alt=""><img src="bg/6.jpg" alt="">
-</div>
 <main>
-  <h1>Ada Issar</h1>
-  <p>Her private photo journal, for members.</p>
-  <a id="enter" hidden rel="noreferrer">Enter the site</a>
-  <p id="away">The site is away right now. Please check back soon.</p>
-  <small>For adults, 18 and over.</small>
+  <header>
+    <h1>Ada Issar</h1>
+    <p id="lead">Where would you like to go?</p>
+    <p id="away" role="status" hidden>The website and shop are taking a short break. Please try again in a few minutes.</p>
+  </header>
+  <nav aria-label="Ada's pages">
+    <a id="site" data-path="/">
+      <span class="window"><img src="pics/site.webp" alt="" width="560" height="800"><i></i></span>
+      <span class="text"><strong>Website</strong><span>Her private photo collection</span></span>
+    </a>
+    <a id="shop" data-path="/shop">
+      <span class="window"><img src="pics/shop.webp" alt="" width="560" height="800"><i></i></span>
+      <span class="text"><strong>Shop</strong><span>Merchandise, no membership needed</span></span>
+    </a>
+    <a href="https://www.instagram.com/iam.adaissar" rel="noreferrer">
+      <span class="window"><img src="pics/instagram.webp" alt="" width="560" height="800"><i></i></span>
+      <span class="text"><strong>Instagram</strong><span>@iam.adaissar</span></span>
+    </a>
+  </nav>
+  <small>The website is for adults, 18 and over.</small>
 </main>
 <script src="link.js"></script>
 <script src="page.js"></script>
