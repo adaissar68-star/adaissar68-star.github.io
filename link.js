@@ -1,1 +1,1 @@
-const SITE_URL = "https://nicholas-issn-genre-sponsor.trycloudflare.com";
+const SITE_URL = "https://controversial-ebooks-quarterly-incidence.trycloudflare.com";
