@@ -1,1 +1,1 @@
-const SITE_URL = "https://burn-css-archived-wagner.trycloudflare.com";
+const SITE_URL = "https://flavor-negotiations-wildlife-seeker.trycloudflare.com";
