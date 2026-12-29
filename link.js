@@ -1,1 +1,1 @@
-const SITE_URL = "https://flavor-negotiations-wildlife-seeker.trycloudflare.com";
+const SITE_URL = "https://sink-quiz-proof-scientists.trycloudflare.com";
